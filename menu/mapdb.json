@@ -1,0 +1,26 @@
+{
+  "episodes": [
+    {
+      "id": "zaero",
+      "command": "newgame_zaero",
+      "name": "Zaero",
+      "activity": "start_zaero",
+      "needsSkillSelect": true
+    }
+  ],
+  "maps": [
+    {
+      "bsp": "elogo.cin+intro.cin+zlogo.cin+zbase1",
+      "title": "Zaero",
+      "episode": "zaero",
+      "display_bsp": false,
+      "sp": true
+    },
+    {
+      "bsp": "zbase1",
+      "title": "Outer Perimeter",
+      "episode": "zaero",
+      "unit": 1
+    }
+  ]
+}
